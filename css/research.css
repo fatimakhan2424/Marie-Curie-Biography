@@ -1,0 +1,524 @@
+
+/* ==========================================
+   RESEARCH PAGE
+========================================== */
+
+
+/* RESEARCH HERO */
+
+.research-hero {
+    background: linear-gradient(rgba(7, 24, 44, 0.60), rgba(7, 24, 44, 0.65)),
+                url("../images/marie-research.jpg") center/cover no-repeat;
+    padding: 110px 20px;
+    color: #fff;
+    text-align: center;
+}
+
+.research-subtitle {
+    color: #d6ad62;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    display: inline-block;
+    margin-bottom: 18px;
+}
+
+.research-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.research-hero p {
+    max-width: 750px;
+    margin: auto;
+    color: #e0e3e8;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* COMMON SECTION STYLING */
+
+.research-intro,
+.radioactivity-section,
+.discoveries-section,
+.research-process-section,
+.research-impact-section,
+.research-nobel-section {
+    padding: 85px 0;
+}
+
+.research-intro {
+    background: #f8f5ee;
+}
+
+.research-page .section-padding {
+    padding: 85px 0;
+}
+
+.research-hero + section .section-subtitle,
+.research-intro .section-subtitle,
+.radioactivity-section .section-subtitle,
+.discoveries-section .section-subtitle,
+.research-process-section .section-subtitle,
+.research-impact-section .section-subtitle,
+.research-nobel-section .section-subtitle {
+    color: #b58a42;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.research-intro .section-title,
+.radioactivity-section .section-title,
+.discoveries-section .section-title,
+.research-process-section .section-title,
+.research-impact-section .section-title,
+.research-nobel-section .section-title {
+    color: #07182c;
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.section-description {
+    max-width: 700px;
+    margin: 0 auto;
+    color: #666;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/* RESEARCH INTRODUCTION */
+
+.research-intro p {
+    color: #555b63;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 18px;
+}
+
+.research-main-image {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 15px 35px rgba(7, 24, 44, 0.15);
+}
+
+
+/* RADIOACTIVITY SECTION */
+
+.radioactivity-section {
+    background: #ffffff;
+}
+
+.research-heading {
+    color: #07182c;
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.radioactivity-section p {
+    color: #555b63;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 18px;
+}
+
+.radioactivity-section strong {
+    color: #b58a42;
+}
+
+.research-secondary-image {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 15px 35px rgba(7, 24, 44, 0.13);
+}
+
+
+/* DISCOVERIES SECTION */
+
+.discoveries-section {
+    background: #f8f5ee;
+}
+
+.research-card {
+    background: #ffffff;
+    height: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #eee5d5;
+    box-shadow: 0 8px 25px rgba(7, 24, 44, 0.07);
+    transition: 0.4s ease;
+}
+
+.research-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 35px rgba(7, 24, 44, 0.13);
+}
+
+.research-card-image {
+    width: 100%;
+    height: 260px;
+    overflow: hidden;
+}
+
+.research-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s ease;
+}
+
+.research-card:hover .research-card-image img {
+    transform: scale(1.06);
+}
+
+.research-card-body {
+    padding: 30px;
+}
+
+.discovery-year {
+    color: #b58a42;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.research-card-body h3 {
+    color: #07182c;
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    font-weight: 700;
+    margin: 12px 0;
+}
+
+.research-card-body p {
+    color: #666;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.discovery-fact {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #f8f5ee;
+    color: #07182c;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.discovery-fact i {
+    color: #b58a42;
+    font-size: 18px;
+}
+
+
+/* RESEARCH PROCESS */
+
+.research-process-section {
+    background: #ffffff;
+}
+
+.process-card {
+    height: 100%;
+    background: #f8f5ee;
+    border: 1px solid #eee5d5;
+    border-radius: 12px;
+    padding: 30px 22px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.process-card:hover {
+    transform: translateY(-8px);
+    background: #07182c;
+    box-shadow: 0 12px 28px rgba(7, 24, 44, 0.15);
+}
+
+.process-icon {
+    width: 65px;
+    height: 65px;
+    background: #d6ad62;
+    color: #07182c;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 22px;
+    font-size: 27px;
+}
+
+.process-card h4 {
+    color: #07182c;
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.process-card p {
+    color: #666;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    line-height: 1.9;
+    margin-bottom: 0;
+}
+
+.process-card:hover h4 {
+    color: #d6ad62;
+}
+
+.process-card:hover p {
+    color: #e0e3e8;
+}
+
+
+/* RESEARCH IMPACT */
+
+.research-impact-section {
+    background: #f8f5ee;
+}
+
+.research-impact-image {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 15px 35px rgba(7, 24, 44, 0.13);
+}
+
+.research-impact-section p {
+    color: #555b63;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 18px;
+}
+
+
+/* NOBEL RESEARCH SECTION */
+
+.research-nobel-section {
+    background: #ffffff;
+}
+
+.nobel-research-card {
+    height: 100%;
+    padding: 35px 30px;
+    text-align: center;
+    background: #f8f5ee;
+    border: 1px solid #eee5d5;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.nobel-research-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 30px rgba(7, 24, 44, 0.10);
+}
+
+.nobel-icon {
+    width: 70px;
+    height: 70px;
+    background: #d6ad62;
+    color: #07182c;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+    font-size: 30px;
+}
+
+.nobel-research-card h3 {
+    color: #b58a42;
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.nobel-research-card h4 {
+    color: #07182c;
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 700;
+    margin: 12px 0;
+}
+
+.nobel-research-card p {
+    color: #666;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 0;
+}
+
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 991px) {
+
+    .research-hero {
+        padding: 85px 20px;
+    }
+
+    .research-hero h1 {
+        font-size: 40px;
+    }
+
+    .research-main-image,
+    .research-impact-image {
+        height: 380px;
+    }
+
+    .research-secondary-image {
+        height: 350px;
+    }
+
+    .research-intro .section-title,
+    .radioactivity-section .section-title,
+    .discoveries-section .section-title,
+    .research-process-section .section-title,
+    .research-impact-section .section-title,
+    .research-nobel-section .section-title {
+        font-size: 32px;
+    }
+
+}
+
+
+@media (max-width: 767px) {
+
+    .research-hero {
+        padding: 70px 18px;
+    }
+
+    .research-hero h1 {
+        font-size: 32px;
+    }
+
+    .research-hero p {
+        font-size: 13px;
+    }
+
+    .research-intro,
+    .radioactivity-section,
+    .discoveries-section,
+    .research-process-section,
+    .research-impact-section,
+    .research-nobel-section {
+        padding: 65px 0;
+    }
+
+    .research-main-image,
+    .research-impact-image {
+        height: 320px;
+    }
+
+    .research-secondary-image {
+        height: 300px;
+    }
+
+    .research-card-image {
+        height: 230px;
+    }
+
+    .research-card-body {
+        padding: 24px;
+    }
+
+    .research-heading {
+        font-size: 25px;
+    }
+
+    .research-intro .section-title,
+    .radioactivity-section .section-title,
+    .discoveries-section .section-title,
+    .research-process-section .section-title,
+    .research-impact-section .section-title,
+    .research-nobel-section .section-title {
+        font-size: 29px;
+    }
+
+    .process-card {
+        padding: 25px 20px;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .research-hero h1 {
+        font-size: 27px;
+    }
+
+    .research-subtitle {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .research-main-image,
+    .research-impact-image {
+        height: 260px;
+    }
+
+    .research-secondary-image {
+        height: 250px;
+    }
+
+    .research-card-image {
+        height: 210px;
+    }
+
+    .research-card-body {
+        padding: 20px;
+    }
+
+    .research-card-body h3 {
+        font-size: 25px;
+    }
+
+    .research-intro .section-title,
+    .radioactivity-section .section-title,
+    .discoveries-section .section-title,
+    .research-process-section .section-title,
+    .research-impact-section .section-title,
+    .research-nobel-section .section-title {
+        font-size: 25px;
+    }
+
+}
+/* POLONIUM & RADIUM IMAGE FIX */
+
+.research-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    object-position: center;
+    background-color: #f5f1e8;
+    padding: 15px;
+}

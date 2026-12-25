@@ -1,0 +1,577 @@
+
+/* ==========================================
+   MARIE CURIE - GALLERY PAGE
+========================================== */
+
+
+/* ==========================================
+   GALLERY HERO SLIDESHOW
+========================================== */
+
+.gallery-hero {
+    position: relative;
+    min-height: 620px;
+    height: 85vh;
+    max-height: 780px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background-color: #07182c;
+}
+
+/* SLIDES CONTAINER */
+
+.gallery-slides {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+}
+
+/* INDIVIDUAL SLIDES */
+
+.gallery-slide {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0;
+    transform: scale(1.08);
+    transition: opacity 1.5s ease, transform 6s ease;
+}
+
+.gallery-slide.active {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* DARK OVERLAY */
+
+.gallery-hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(5, 17, 32, 0.94) 0%,
+            rgba(7, 24, 44, 0.78) 48%,
+            rgba(7, 24, 44, 0.35) 100%
+        );
+}
+
+/* HERO CONTENT */
+
+.gallery-hero-content {
+    position: relative;
+    z-index: 3;
+    text-align: center;
+    max-width: 900px;
+    padding: 40px 20px;
+    animation: galleryContentReveal 1.2s ease forwards;
+}
+
+.gallery-subtitle {
+    display: inline-block;
+    color: #d6ad62;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 5px;
+    margin-bottom: 22px;
+    text-transform: uppercase;
+}
+
+.gallery-hero-content h1 {
+    color: #ffffff;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 7vw, 76px);
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 25px;
+    text-shadow: 0 5px 25px rgba(0, 0, 0, 0.3);
+}
+
+.gallery-hero-content h1 span {
+    color: #d6ad62;
+}
+
+.gallery-hero-content p {
+    max-width: 680px;
+    margin: 0 auto 35px;
+    color: #e2e5e9;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* EXPLORE BUTTON */
+
+.gallery-explore-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 30px;
+    background-color: #d6ad62;
+    color: #10243a;
+    border: 2px solid #d6ad62;
+    border-radius: 3px;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: all 0.4s ease;
+}
+
+.gallery-explore-btn:hover {
+    background-color: transparent;
+    color: #d6ad62;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(214, 173, 98, 0.2);
+}
+
+.gallery-explore-btn i {
+    transition: transform 0.3s ease;
+}
+
+.gallery-explore-btn:hover i {
+    transform: translateY(5px);
+}
+
+/* SLIDE INDICATORS */
+
+.gallery-slide-indicators {
+    position: absolute;
+    z-index: 4;
+    bottom: 35px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 12px;
+}
+
+.gallery-slide-indicators span {
+    width: 28px;
+    height: 4px;
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.45);
+    transition: all 0.4s ease;
+}
+
+.gallery-slide-indicators span.active {
+    width: 55px;
+    background-color: #d6ad62;
+}
+
+/* HERO ANIMATION */
+
+@keyframes galleryContentReveal {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ==========================================
+   GALLERY INTRO
+========================================== */
+
+.gallery-intro {
+    background-color: #f7f4ed;
+    padding: 90px 0 65px;
+}
+
+.gallery-intro .section-subtitle {
+    color: #b18a43;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 4px;
+}
+
+.gallery-intro h2 {
+    color: #10243a;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 4vw, 43px);
+    font-weight: 700;
+    margin: 18px 0;
+}
+
+.gallery-intro p {
+    max-width: 760px;
+    margin: auto;
+    color: #646b73;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* ==========================================
+   GALLERY IMAGE SECTION
+========================================== */
+
+.gallery-section {
+    background-color: #f7f4ed;
+    padding: 45px 0 100px;
+}
+
+.gallery-card {
+    position: relative;
+    height: 330px;
+    overflow: hidden;
+    border-radius: 8px;
+    background-color: #10243a;
+    box-shadow: 0 8px 25px rgba(16, 36, 58, 0.12);
+    cursor: pointer;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.gallery-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 35px rgba(16, 36, 58, 0.2);
+}
+
+/* GALLERY IMAGES */
+
+.gallery-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    transition: transform 0.7s ease;
+}
+
+.gallery-card:hover img {
+    transform: scale(1.12);
+}
+
+/* IMAGE OVERLAY */
+
+.gallery-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 25px;
+    background: linear-gradient(
+        to top,
+        rgba(5, 17, 32, 0.95),
+        rgba(5, 17, 32, 0.45) 45%,
+        transparent
+    );
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.gallery-card:hover .gallery-overlay {
+    opacity: 1;
+}
+
+.gallery-overlay h4 {
+    color: #d6ad62;
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    transform: translateY(15px);
+    transition: transform 0.4s ease;
+}
+
+.gallery-overlay p {
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    margin-bottom: 0;
+    transform: translateY(15px);
+    transition: transform 0.5s ease;
+}
+
+.gallery-card:hover .gallery-overlay h4,
+.gallery-card:hover .gallery-overlay p {
+    transform: translateY(0);
+}
+
+
+/* ==========================================
+   GALLERY QUOTE
+========================================== */
+
+.gallery-quote-section {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(
+        135deg,
+        #07182c,
+        #142e49
+    );
+    padding: 85px 20px;
+    text-align: center;
+}
+
+.gallery-quote-section::before,
+.gallery-quote-section::after {
+    content: "";
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    border: 1px solid rgba(214, 173, 98, 0.18);
+    border-radius: 50%;
+}
+
+.gallery-quote-section::before {
+    top: -110px;
+    left: -80px;
+}
+
+.gallery-quote-section::after {
+    bottom: -120px;
+    right: -80px;
+}
+
+.gallery-quote-section i {
+    color: #d6ad62;
+    font-size: 55px;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.gallery-quote-section h2 {
+    position: relative;
+    z-index: 1;
+    max-width: 850px;
+    margin: 0 auto 22px;
+    color: #ffffff;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(25px, 4vw, 38px);
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+.gallery-quote-section p {
+    color: #d6ad62;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+
+/* ==========================================
+   GALLERY RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 991px) {
+
+    .gallery-hero {
+        height: 70vh;
+        min-height: 550px;
+    }
+
+    .gallery-card {
+        height: 300px;
+    }
+
+    .gallery-overlay {
+        opacity: 1;
+    }
+
+    .gallery-overlay h4,
+    .gallery-overlay p {
+        transform: translateY(0);
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .gallery-hero {
+        height: 620px;
+        min-height: 0;
+    }
+
+    .gallery-hero-content {
+        padding: 30px 20px;
+    }
+
+    .gallery-subtitle {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    .gallery-hero-content h1 {
+        font-size: 43px;
+    }
+
+    .gallery-hero-content p {
+        font-size: 14px;
+    }
+
+    .gallery-intro {
+        padding: 65px 0 45px;
+    }
+
+    .gallery-section {
+        padding: 30px 0 65px;
+    }
+
+    .gallery-card {
+        height: 290px;
+    }
+
+    .gallery-overlay {
+        padding: 18px;
+    }
+
+    .gallery-overlay h4 {
+        font-size: 20px;
+    }
+
+    .gallery-quote-section {
+        padding: 65px 20px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .gallery-hero-content h1 {
+        font-size: 36px;
+    }
+
+    .gallery-card {
+        height: 260px;
+    }
+
+    .gallery-slide-indicators {
+        bottom: 22px;
+    }
+
+}
+
+
+/* ==========================================
+   GALLERY LIGHTBOX
+========================================== */
+
+.gallery-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 80px;
+    background: rgba(3, 12, 24, 0.96);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.35s ease;
+}
+
+.gallery-lightbox.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.lightbox-content {
+    text-align: center;
+    max-width: 950px;
+    width: 100%;
+}
+
+.lightbox-content img {
+    max-width: 100%;
+    max-height: 72vh;
+    object-fit: contain;
+    border: 3px solid #d6ad62;
+    border-radius: 5px;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.5);
+}
+
+.lightbox-content p {
+    color: #d6ad62;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    margin: 18px 0 5px;
+}
+
+.lightbox-content span {
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+}
+
+.lightbox-close,
+.lightbox-prev,
+.lightbox-next {
+    position: absolute;
+    border: none;
+    background: transparent;
+    color: #d6ad62;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.lightbox-close {
+    top: 20px;
+    right: 35px;
+    font-size: 45px;
+}
+
+.lightbox-prev,
+.lightbox-next {
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 38px;
+    padding: 15px;
+}
+
+.lightbox-prev {
+    left: 25px;
+}
+
+.lightbox-next {
+    right: 25px;
+}
+
+.lightbox-close:hover,
+.lightbox-prev:hover,
+.lightbox-next:hover {
+    color: #ffffff;
+    transform: scale(1.15);
+}
+
+@media (max-width: 576px) {
+    .gallery-lightbox {
+        padding: 55px 45px;
+    }
+
+    .lightbox-content img {
+        max-height: 60vh;
+    }
+
+    .lightbox-prev {
+        left: 3px;
+    }
+
+    .lightbox-next {
+        right: 3px;
+    }
+
+    .lightbox-close {
+        right: 15px;
+        top: 10px;
+    }
+}
+

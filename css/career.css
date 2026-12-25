@@ -1,0 +1,309 @@
+
+/* ==========================================
+   CAREER PAGE
+========================================== */
+
+/* CAREER HERO */
+
+.career-hero {
+    background: linear-gradient(rgba(7, 24, 44, 0.60), rgba(7, 24, 44, 0.65)),
+                url("../images/marie-career.jpg") center/cover no-repeat;
+    padding: 110px 20px;
+    color: #fff;
+    text-align: center;
+}
+
+.career-subtitle {
+    color: #d6ad62;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    display: inline-block;
+    margin-bottom: 18px;
+}
+
+.career-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.career-hero p {
+    max-width: 750px;
+    margin: auto;
+    color: #e0e3e8;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* CAREER INTRODUCTION */
+
+.career-intro {
+    background: #f8f5ee;
+}
+
+.career-main-image {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 15px 35px rgba(7, 24, 44, 0.15);
+}
+
+.career-intro p,
+.career-teaching p,
+.career-war p {
+    color: #555b63;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 18px;
+}
+
+
+/* CAREER JOURNEY */
+
+.career-journey {
+    background: #ffffff;
+}
+
+.career-timeline {
+    max-width: 900px;
+    margin: auto;
+    position: relative;
+    padding: 10px 0;
+}
+
+/* Vertical Timeline Line */
+
+.career-timeline::before {
+    content: "";
+    position: absolute;
+    left: 105px;
+    top: 10px;
+    bottom: 10px;
+    width: 2px;
+    background: #d6ad62;
+}
+
+.career-timeline-item {
+    display: grid;
+    grid-template-columns: 85px 1fr;
+    gap: 45px;
+    position: relative;
+    margin-bottom: 35px;
+}
+
+/* Year Numbers */
+
+.career-year {
+    color: #b58a42;
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    font-weight: 700;
+    text-align: right;
+    padding-top: 22px;
+    white-space: nowrap;
+}
+
+/* Timeline Cards */
+
+.career-timeline-content {
+    background: #f8f5ee;
+    border: 1px solid #eee5d5;
+    border-radius: 10px;
+    padding: 25px 28px;
+    position: relative;
+    transition: 0.3s ease;
+}
+
+/* Timeline Bullets - Corrected Position */
+
+.career-timeline-content::before {
+    content: "";
+    position: absolute;
+    left: -38px;
+    top: 28px;
+    width: 17px;
+    height: 17px;
+    border-radius: 50%;
+    background: #d6ad62;
+    border: 4px solid #fff;
+    box-shadow: 0 0 0 2px #d6ad62;
+    z-index: 2;
+}
+
+.career-timeline-content:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(7, 24, 44, 0.10);
+}
+
+.career-timeline-content h3 {
+    color: #07182c;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.career-timeline-content p {
+    color: #666;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 0;
+}
+
+
+/* TEACHING CAREER */
+
+.career-teaching {
+    background: #f8f5ee;
+}
+
+.career-teaching-image {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 15px 35px rgba(7, 24, 44, 0.13);
+}
+
+
+/* WORLD WAR I */
+
+.career-war {
+    background: #ffffff;
+}
+
+.career-war-image {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 15px 35px rgba(7, 24, 44, 0.13);
+}
+
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 991px) {
+
+    .career-hero {
+        padding: 85px 20px;
+    }
+
+    .career-hero h1 {
+        font-size: 40px;
+    }
+
+    .career-main-image,
+    .career-teaching-image,
+    .career-war-image {
+        height: 380px;
+    }
+
+    .career-timeline-item {
+        gap: 35px;
+    }
+
+}
+
+
+@media (max-width: 767px) {
+
+    .career-hero {
+        padding: 70px 18px;
+    }
+
+    .career-hero h1 {
+        font-size: 32px;
+    }
+
+    .career-hero p {
+        font-size: 13px;
+    }
+
+    .career-main-image,
+    .career-teaching-image,
+    .career-war-image {
+        height: 300px;
+    }
+
+    .career-timeline::before {
+        left: 75px;
+    }
+
+    .career-timeline-item {
+        grid-template-columns: 60px 1fr;
+        gap: 30px;
+        margin-bottom: 25px;
+    }
+
+    .career-year {
+        font-size: 17px;
+    }
+
+    .career-timeline-content {
+        padding: 20px;
+    }
+
+    .career-timeline-content::before {
+        left: -28px;
+        width: 15px;
+        height: 15px;
+    }
+
+    .career-timeline-content h3 {
+        font-size: 19px;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .career-hero h1 {
+        font-size: 27px;
+    }
+
+    .career-subtitle {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .career-main-image,
+    .career-teaching-image,
+    .career-war-image {
+        height: 250px;
+    }
+
+    .career-timeline::before {
+        left: 62px;
+    }
+
+    .career-timeline-item {
+        grid-template-columns: 48px 1fr;
+        gap: 25px;
+    }
+
+    .career-year {
+        font-size: 15px;
+    }
+
+    .career-timeline-content {
+        padding: 16px;
+    }
+
+    .career-timeline-content::before {
+        left: -24px;
+        width: 13px;
+        height: 13px;
+    }
+
+}

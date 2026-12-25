@@ -1,0 +1,775 @@
+
+/* ==========================================
+   BOOKS & PUBLICATIONS PAGE
+========================================== */
+
+/* BOOKS HERO */
+
+.books-hero {
+    min-height: 380px;
+    background:
+        linear-gradient(rgba(7, 24, 44, 0.60), rgba(7, 24, 44, 0.65)),
+        url("../images/treatise-radioactivity.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 90px 20px;
+    color: #fff;
+    text-align: center;
+}
+
+.books-subtitle {
+    color: #d5b46a;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 4px;
+}
+
+.books-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 5vw, 62px);
+    font-weight: 700;
+    margin: 18px 0;
+}
+
+.books-hero p {
+    max-width: 680px;
+    margin: auto;
+    color: #e5e5e5;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* GENERAL HEADINGS */
+
+.books-intro h2,
+.featured-books-section h2,
+.scientific-papers-section h2,
+.writing-contributions-section h2 {
+    font-family: 'Playfair Display', serif;
+    color: #102b46;
+    font-size: clamp(28px, 3vw, 38px);
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.section-label {
+    color: #b28b3c;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.books-intro,
+.featured-books-section,
+.scientific-papers-section,
+.writing-contributions-section {
+    padding: 85px 0;
+}
+
+
+/* BOOKS INTRODUCTION */
+
+.books-intro {
+    background: #fbf9f4;
+}
+
+.books-intro p {
+    color: #606873;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 17px;
+}
+
+.books-main-image {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.13);
+}
+
+
+/* FEATURED BOOKS */
+
+.featured-books-section {
+    background: #f3f0e8;
+}
+
+.featured-books-section .text-center > p {
+    color: #69717a;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.book-card {
+    height: 100%;
+    background: #fff;
+    border-radius: 13px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(16, 43, 70, 0.08);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.book-card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 15px 35px rgba(16, 43, 70, 0.15);
+}
+
+
+/* BOOK IMAGES */
+
+.book-image {
+    width: 100%;
+    height: 280px;
+    overflow: hidden;
+    background: #eae5d9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.book-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.book-card:hover .book-image img {
+    transform: scale(1.05);
+}
+
+
+/* BOOK CONTENT */
+
+.book-content {
+    padding: 27px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.book-year {
+    color: #a47b2b;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.book-content h3 {
+    color: #102b46;
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 14px;
+    line-height: 1.4;
+}
+
+.book-content p {
+    color: #68717a;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.book-category {
+    display: inline-block;
+    background: #f5efdf;
+    color: #947027;
+    padding: 8px 13px;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: 600;
+    margin-top: auto;
+}
+
+
+/* SCIENTIFIC PAPERS */
+
+.scientific-papers-section {
+    background: #fbf9f4;
+}
+
+.scientific-papers-section p {
+    color: #606873;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 17px;
+}
+
+.papers-image {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+
+/* WRITING CONTRIBUTIONS */
+
+.writing-contributions-section {
+    background: #f3f0e8;
+}
+
+.writing-card {
+    height: 100%;
+    padding: 35px 28px;
+    background: #fff;
+    border: 1px solid #eee7d8;
+    border-radius: 12px;
+    text-align: center;
+    transition: all 0.35s ease;
+}
+
+.writing-card:hover {
+    transform: translateY(-8px);
+    border-color: #c6a45d;
+    box-shadow: 0 12px 30px rgba(16, 43, 70, 0.09);
+}
+
+.writing-icon {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 22px;
+    border-radius: 50%;
+    background: #f5efdf;
+    color: #a47b2b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+}
+
+.writing-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: #102b46;
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.writing-card p {
+    color: #68717a;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 0;
+}
+
+
+/* QUOTE SECTION */
+
+.books-quote-section {
+    padding: 85px 20px;
+    background: #102b46;
+    color: #fff;
+}
+
+.quote-icon {
+    color: #d5b46a;
+    font-size: 48px;
+}
+
+.books-quote-section h2 {
+    max-width: 800px;
+    margin: 15px auto 20px;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(23px, 3vw, 35px);
+    line-height: 1.6;
+    color: #fff;
+}
+
+.books-quote-section p {
+    color: #d5b46a;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+
+/* NAVBAR */
+
+.books-navbar {
+    background: #102b46;
+}
+
+.books-navbar .navbar-brand {
+    color: #d5b46a;
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.books-navbar .nav-link {
+    color: #fff;
+    font-size: 13px;
+    margin-left: 8px;
+    transition: color 0.3s ease;
+}
+
+.books-navbar .nav-link:hover,
+.books-navbar .nav-link.active {
+    color: #d5b46a;
+}
+
+
+/* FOOTER */
+
+.main-footer {
+    background: #091c30;
+    color: #fff;
+    padding: 40px 0;
+}
+
+.main-footer h4 {
+    color: #d5b46a;
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.main-footer p {
+    color: #c4ccd4;
+    font-size: 12px;
+    margin-bottom: 7px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 991px) {
+
+    .books-hero {
+        min-height: 330px;
+    }
+
+    .books-intro,
+    .featured-books-section,
+    .scientific-papers-section,
+    .writing-contributions-section {
+        padding: 65px 0;
+    }
+
+    .books-main-image,
+    .papers-image {
+        height: 350px;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .books-hero {
+        min-height: 300px;
+        padding: 70px 15px;
+    }
+
+    .books-subtitle {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .books-main-image,
+    .papers-image {
+        height: 300px;
+    }
+
+    .book-image {
+        height: 260px;
+    }
+
+    .book-content {
+        padding: 23px;
+    }
+
+    .books-quote-section {
+        padding: 65px 15px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .book-image {
+        height: 230px;
+    }
+
+    .book-content h3 {
+        font-size: 19px;
+    }
+
+    .book-content p {
+        font-size: 12px;
+    }
+
+    .writing-card {
+        padding: 28px 20px;
+    }
+
+}
+
+/* ==========================================
+   BOOK READ MORE BUTTON
+========================================== */
+
+.book-read-more {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 11px 25px;
+
+    background-color: #c5a45d;
+    color: #10243a;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+
+    text-decoration: none;
+    border: 2px solid #c5a45d;
+    border-radius: 4px;
+
+    transition: all 0.3s ease;
+}
+
+.book-read-more:hover {
+    background-color: #10243a;
+    color: #c5a45d;
+    border-color: #10243a;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(16, 36, 58, 0.2);
+}
+
+/* Keep buttons aligned */
+.book-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.book-content .book-read-more {
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+.book-card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.book-content {
+    flex: 1;
+}
+
+/* ==========================================
+   BOOK DETAIL PAGE
+========================================== */
+
+/* DETAIL NAVBAR */
+
+.book-detail-navbar {
+    background-color: #10243a;
+    padding: 15px 0;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.12);
+}
+
+.book-detail-navbar .navbar-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 700;
+    color: #c5a45d;
+    letter-spacing: 1px;
+}
+
+.book-detail-navbar .nav-link {
+    color: #ffffff;
+    font-size: 13px;
+    margin-left: 12px;
+    transition: 0.3s ease;
+}
+
+.book-detail-navbar .nav-link:hover,
+.book-detail-navbar .nav-link.active {
+    color: #c5a45d;
+}
+
+
+/* DETAIL HERO */
+
+.book-detail-hero {
+    background:
+        linear-gradient(rgba(10, 29, 48, 0.60),
+        rgba(10, 29, 48, 0.65)),
+        url("../images/pierre-curie-book.jpg");
+
+    background-size: cover;
+    background-position: center;
+    padding: 90px 0;
+    color: #ffffff;
+    text-align: center;
+}
+
+.book-detail-hero span {
+    color: #c5a45d;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.book-detail-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    font-weight: 700;
+    margin: 15px 0;
+}
+
+.book-detail-hero p {
+    color: #e6e6e6;
+    font-size: 15px;
+    margin-bottom: 0;
+}
+
+
+/* DETAIL SECTION */
+
+.book-detail-section {
+    background-color: #f8f6f0;
+}
+
+.book-detail-section .container {
+    max-width: 1150px;
+}
+
+
+/* BOOK IMAGE */
+
+.book-detail-image-box {
+    background-color: #ffffff;
+    padding: 20px;
+    border: 1px solid #e6dfcf;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(16, 36, 58, 0.10);
+    overflow: hidden;
+}
+
+.book-detail-image-box img {
+    width: 100%;
+    height: 520px;
+    object-fit: contain;
+    object-position: center;
+    transition: transform 0.4s ease;
+}
+
+.book-detail-image-box:hover img {
+    transform: scale(1.03);
+}
+
+
+/* BOOK INFORMATION */
+
+.book-detail-label {
+    display: inline-block;
+    background-color: #eee5d1;
+    color: #8b6c2e;
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 18px;
+    letter-spacing: 0.5px;
+}
+
+.book-detail-section h2 {
+    font-family: 'Playfair Display', serif;
+    color: #10243a;
+    font-size: 37px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 18px;
+}
+
+.book-detail-year {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #a08342;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 28px;
+}
+
+.book-detail-year i {
+    font-size: 19px;
+}
+
+.book-detail-section h3 {
+    font-family: 'Playfair Display', serif;
+    color: #10243a;
+    font-size: 22px;
+    font-weight: 700;
+    margin-top: 28px;
+    margin-bottom: 12px;
+}
+
+.book-detail-section p {
+    color: #5f6268;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+    white-space: pre-line;
+}
+
+
+/* IMPORTANT TOPICS */
+
+.book-detail-section ul {
+    padding-left: 22px;
+    margin-bottom: 20px;
+}
+
+.book-detail-section ul li {
+    color: #5f6268;
+    font-size: 14px;
+    line-height: 1.9;
+    padding-left: 5px;
+    margin-bottom: 7px;
+}
+
+.book-detail-section ul li::marker {
+    color: #c5a45d;
+}
+
+
+/* BACK BUTTON */
+
+.book-back-button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+
+    background-color: #10243a;
+    color: #ffffff;
+
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+
+    border: 2px solid #10243a;
+    border-radius: 4px;
+
+    transition: all 0.3s ease;
+}
+
+.book-back-button i {
+    margin-right: 8px;
+}
+
+.book-back-button:hover {
+    background-color: #c5a45d;
+    color: #10243a;
+    border-color: #c5a45d;
+    transform: translateY(-3px);
+}
+
+
+/* FOOTER */
+
+.book-detail-section ~ .main-footer {
+    background-color: #10243a;
+    color: #ffffff;
+    padding: 40px 0 20px;
+}
+
+.book-detail-section ~ .main-footer h3 {
+    color: #c5a45d;
+    font-family: 'Playfair Display', serif;
+}
+
+.book-detail-section ~ .main-footer p {
+    color: #d5d5d5;
+    font-size: 13px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 991px) {
+
+    .book-detail-hero {
+        padding: 70px 20px;
+    }
+
+    .book-detail-hero h1 {
+        font-size: 40px;
+    }
+
+    .book-detail-image-box img {
+        height: 430px;
+    }
+
+    .book-detail-section h2 {
+        font-size: 32px;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .book-detail-hero {
+        padding: 60px 15px;
+    }
+
+    .book-detail-hero h1 {
+        font-size: 32px;
+    }
+
+    .book-detail-hero p {
+        font-size: 13px;
+    }
+
+    .book-detail-image-box img {
+        height: 350px;
+    }
+
+    .book-detail-section h2 {
+        font-size: 28px;
+    }
+
+    .book-detail-section h3 {
+        font-size: 20px;
+    }
+
+    .book-detail-section p,
+    .book-detail-section ul li {
+        font-size: 13px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .book-detail-image-box {
+        padding: 12px;
+    }
+
+    .book-detail-image-box img {
+        height: 280px;
+    }
+
+    .book-back-button {
+        width: 100%;
+        text-align: center;
+    }
+
+}

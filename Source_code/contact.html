@@ -1,0 +1,551 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | Marie Curie – A Life of Science</title>
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/contact.css">
+    <link rel="stylesheet" href="../css/ticker.css">
+
+</head>
+
+<body id="home">
+
+    <!-- =================================
+         NAVBAR
+    ================================== -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark custom-navbar sticky-top">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+                <span class="brand-mark">MC</span>
+                <span class="brand-name">Marie Curie</span>
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="biography.html">Biography</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="education.html">Education</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="career.html">Career</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="research.html">Research</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="awards.html">Awards</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="books.html">Books</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Gallery</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contact.html">Contact</a>
+                    </li>
+
+                    <li class="nav-item visitor-box">
+                        <i class="bi bi-people-fill"></i>
+                        <span>Visitors:</span>
+                        <strong id="visitorCount">0</strong>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- =================================
+         CONTACT HERO
+    ================================== -->
+
+    <section class="contact-hero">
+
+        <div class="contact-hero-overlay"></div>
+
+        <div class="container contact-hero-content">
+
+            <span class="contact-subtitle">CONNECT WITH US</span>
+
+            <h1>Get In Touch</h1>
+
+            <p>
+                Have a question or feedback about this biography?
+                We would love to hear from you.
+            </p>
+
+            <a href="#contact-section" class="contact-hero-btn">
+                Contact Us
+                <i class="bi bi-arrow-down"></i>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         CONTACT SECTION
+    ================================== -->
+
+    <section class="contact-section" id="contact-section">
+
+        <div class="container">
+
+            <!-- SECTION HEADING -->
+
+            <div class="contact-heading text-center">
+
+                <span>WE ARE HERE TO HELP</span>
+
+                <h2>Let's Start a Conversation</h2>
+
+                <p>
+                    Share your thoughts, questions or suggestions
+                    about the Marie Curie biography website.
+                </p>
+
+            </div>
+
+
+            <div class="row g-5 align-items-stretch">
+
+
+                <!-- CONTACT INFORMATION -->
+
+                <div class="col-lg-5">
+
+                    <div class="contact-info-box">
+
+                        <h3>Contact Information</h3>
+
+                        <p>
+                            Feel free to explore our contact details
+                            and share your thoughts with us.
+                        </p>
+
+
+                        <!-- EMAIL -->
+
+                        <div class="contact-info-item">
+
+                            <div class="contact-icon">
+                                <i class="bi bi-envelope"></i>
+                            </div>
+
+                            <div>
+                                <h5>Email</h5>
+                                <p>marie12@gmail.com</p>
+                            </div>
+
+                        </div>
+
+
+                        <!-- WEBSITE -->
+
+                        <div class="contact-info-item">
+
+                            <div class="contact-icon">
+                                <i class="bi bi-globe"></i>
+                            </div>
+
+                            <div>
+                                <h5>Website</h5>
+                                <p>Marie Curie – A Life of Science</p>
+                            </div>
+
+                        </div>
+
+
+                        <!-- PROJECT -->
+
+                        <div class="contact-info-item">
+
+                            <div class="contact-icon">
+                                <i class="bi bi-book"></i>
+                            </div>
+
+                            <div>
+                                <h5>Project</h5>
+                                <p>Science Biography Website</p>
+                            </div>
+
+                        </div>
+
+
+                        <!-- VISITOR LOCATION -->
+
+                        <div class="contact-info-item">
+
+                            <div class="contact-icon">
+                                <i class="bi bi-geo-alt"></i>
+                            </div>
+
+                            <div class="location-details">
+
+                                <h5>Your Location</h5>
+
+                                <p id="visitorLocation">
+                                    Location not detected
+                                </p>
+
+                                <button type="button"
+                                    id="getLocation"
+                                    class="location-btn">
+
+                                    <i class="bi bi-crosshair"></i>
+                                    Detect My Location
+
+                                </button>
+
+                                
+                             <div id="locationMap" class="location-map">
+                             <p>Click Detect My Location to show your map.</p>
+                             </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- DECORATION -->
+
+                        <div class="contact-decoration">
+                            <i class="bi bi-stars"></i>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CONTACT FORM -->
+
+                <div class="col-lg-7">
+
+                    <div class="contact-form-box">
+
+                        <h3>Send Us a Message</h3>
+
+                        <p>
+                            Fill in the form below and share your message.
+                        </p>
+
+
+                        <form id="contactForm">
+
+                            <div class="row">
+
+                                <!-- NAME -->
+
+                                <div class="col-md-6 mb-4">
+
+                                    <label for="contactName">
+                                        Your Name
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        id="contactName"
+                                        class="form-control"
+                                        placeholder="Enter your name"
+                                        required>
+
+                                </div>
+
+
+                                <!-- EMAIL -->
+
+                                <div class="col-md-6 mb-4">
+
+                                    <label for="contactEmail">
+                                        Email Address
+                                    </label>
+
+                                    <input
+                                        type="email"
+                                        id="contactEmail"
+                                        class="form-control"
+                                        placeholder="Enter your email"
+                                        required>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- SUBJECT -->
+
+                            <div class="mb-4">
+
+                                <label for="contactSubject">
+                                    Subject
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="contactSubject"
+                                    class="form-control"
+                                    placeholder="Enter subject"
+                                    required>
+
+                            </div>
+
+
+                            <!-- MESSAGE -->
+
+                            <div class="mb-4">
+
+                                <label for="contactMessage">
+                                    Your Message
+                                </label>
+
+                                <textarea
+                                    id="contactMessage"
+                                    class="form-control"
+                                    rows="6"
+                                    placeholder="Write your message here..."
+                                    required></textarea>
+
+                            </div>
+
+
+                            <!-- SUBMIT BUTTON -->
+
+                            <button type="submit" class="contact-submit-btn">
+
+                                Send Message
+                                <i class="bi bi-send"></i>
+
+                            </button>
+
+
+                            <!-- FORM RESPONSE -->
+
+                            <div id="formMessage" class="form-message"></div>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="page-story-section contact-news-section">
+        <div class="container">
+            <div class="story-section-heading">
+                <span class="section-subtitle">SCIENCE BRIEFING</span>
+                <h2>Research That Continues to Move Science Forward</h2>
+                <p>Curie's work on radioactivity helped establish fields that still inform medicine, chemistry and research today.</p>
+            </div>
+            <div class="story-card-grid">
+                <article class="story-card">
+                    <span class="story-card-meta">MEDICINE</span>
+                    <h3>Radioisotopes in Care</h3>
+                    <p>Researchers use radioactive isotopes in diagnostic imaging and some targeted treatments, building on the foundations of radiochemistry.</p>
+                </article>
+                <article class="story-card">
+                    <span class="story-card-meta">CHEMISTRY</span>
+                    <h3>Understanding Atomic Change</h3>
+                    <p>Studying radioactive decay helps scientists investigate atomic structure, measure materials and understand how elements transform.</p>
+                </article>
+                <article class="story-card">
+                    <span class="story-card-meta">RESEARCH</span>
+                    <h3>Safety Through Measurement</h3>
+                    <p>Modern laboratories pair careful measurement with radiation-protection practices to make research and medical applications safer.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================================
+         FOOTER
+    ================================== -->
+
+    <footer class="main-footer">
+
+        <div class="container">
+
+            <div class="row gy-4">
+
+                <!-- ABOUT -->
+
+                <div class="col-lg-3 col-md-6">
+
+                    <a href="index.html" class="footer-brand">
+                        MC — Marie Curie
+                    </a>
+
+                    <p>
+                        An interactive biography celebrating the life,
+                        discoveries and achievements of a remarkable
+                        Nobel Prize-winning scientist.
+                    </p>
+
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-6">
+
+                    <h5>Explore</h5>
+
+                    <ul>
+                        <li><a href="biography.html">Biography</a></li>
+                        <li><a href="education.html">Education</a></li>
+                        <li><a href="career.html">Career</a></li>
+                        <li><a href="research.html">Research</a></li>
+                    </ul>
+
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-6">
+
+                    <h5>Discover More</h5>
+
+                    <ul>
+                        <li><a href="awards.html">Awards</a></li>
+                        <li><a href="books.html">Selected Works</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+
+                </div>
+
+                <div class="col-lg-3 col-md-6 footer-links">
+
+                    <h5>Links</h5>
+
+                    <ul>
+                        <li><i class="bi bi-link-45deg" aria-hidden="true"></i> <a href="https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/" target="_blank" rel="noopener noreferrer">Nobel Prize – Marie Curie, Physics 1903</a></li>
+                        <li><i class="bi bi-link-45deg" aria-hidden="true"></i> <a href="https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/biographical/" target="_blank" rel="noopener noreferrer">Nobel Prize – Marie Curie, Chemistry 1911</a></li>
+                        <li><i class="bi bi-link-45deg" aria-hidden="true"></i> <a href="https://www.sciencehistory.org/education/scientific-biographies/marie-sklodowska-curie/" target="_blank" rel="noopener noreferrer">Science History Institute – Marie Sklodowska Curie</a></li>
+                    </ul>
+
+                </div>
+
+
+            </div>
+
+
+            <!-- FOOTER BOTTOM -->
+
+            <div class="footer-bottom">
+
+                <p>
+                    © 2026 Marie Curie — A Life of Science.
+                    Educational project.
+                </p>
+
+                <a href="#home">Back to Top ↑</a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =================================
+         LIVE INFORMATION TICKER
+    ================================== -->
+
+    <div class="live-ticker">
+
+        <div class="ticker-content">
+
+            <span>
+                <i class="bi bi-calendar3"></i>
+                Date:
+                <strong id="liveDate">Loading...</strong>
+            </span>
+
+            <span>
+                <i class="bi bi-clock"></i>
+                Time:
+                <strong id="liveTime">Loading...</strong>
+            </span>
+
+            <span>
+                <i class="bi bi-geo-alt"></i>
+                Location:
+                <strong id="liveLocation">Checking permission...</strong>
+            </span>
+
+            <span class="ticker-message">
+                Celebrating curiosity, courage and scientific discovery.
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <!-- =================================
+         JAVASCRIPT FILES
+    ================================== -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="../js/script.js"></script>
+
+    <script src="../js/contact.js"></script>
+
+</body>
+
+</html>

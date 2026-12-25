@@ -1,0 +1,394 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gallery | Marie Curie</title>
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/gallery.css">
+    <link rel="stylesheet" href="../css/ticker.css">
+</head>
+
+<body>
+
+   <!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark custom-navbar sticky-top">
+    <div class="container">
+
+        <a class="navbar-brand" href="index.html">
+            <span class="brand-mark">MC</span>
+            <span class="brand-name">Marie Curie</span>
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+            aria-controls="mainNavbar" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainNavbar">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="biography.html">Biography</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="education.html">Education</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="career.html">Career</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="research.html">Research</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="awards.html">Awards</a>
+                </li>
+                
+                 <li class="nav-item">
+                <a class="nav-link" href="books.html">Books</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="gallery.html">Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+                <li class="nav-item visitor-box">
+                    <i class="bi bi-people-fill"></i>
+                    <span>Visitors:</span>
+                    <strong id="visitorCount">0</strong>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+
+<!-- GALLERY HERO SLIDESHOW -->
+<section class="gallery-hero">
+
+    <div class="gallery-slides">
+
+        <div class="gallery-slide active"
+            style="background-image: url('../images/marie-curie-intro.jpg');">
+        </div>
+
+        <div class="gallery-slide"
+            style="background-image: url('../images/marie-career.jpg');">
+        </div>
+
+        <div class="gallery-slide"
+            style="background-image: url('../images/marie-laboratory.jpg');">
+        </div>
+
+        <div class="gallery-slide"
+            style="background-image: url('../images/marie-pierre.jpg');">
+        </div>
+
+        <div class="gallery-slide"
+            style="background-image: url('../images/marie-family.jpg');">
+        </div>
+
+    </div>
+
+    <div class="gallery-hero-overlay"></div>
+
+    <div class="container gallery-hero-content">
+
+        <span class="gallery-subtitle">A VISUAL JOURNEY THROUGH HISTORY</span>
+
+        <h1>Marie Curie <span>Gallery</span></h1>
+
+        <p>
+            Discover the extraordinary life, scientific discoveries
+            and unforgettable achievements of Marie Curie.
+        </p>
+
+        <a href="#gallery" class="gallery-explore-btn">
+            Explore Gallery <i class="bi bi-arrow-down"></i>
+        </a>
+
+    </div>
+
+    <div class="gallery-slide-indicators">
+        <span class="active"></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+</section>
+
+
+
+
+    <!-- GALLERY SECTION -->
+    <section class="gallery-section section-padding">
+        <div class="container">
+
+            <div class="row g-4">
+
+                <!-- IMAGE 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-card">
+                        <img src="../images/marie-science.jpg" alt="Marie Curie Portrait">
+                        <div class="gallery-overlay">
+                            <h4>Marie Curie</h4>
+                            <p>The pioneering scientist</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- IMAGE 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-card">
+                        <img src="../images/early_edc.jpg" alt="Marie Curie's Early Education">
+                        <div class="gallery-overlay">
+                            <h4>Early Education</h4>
+                            <p>Her journey of learning</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- IMAGE 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-card">
+                        <img src="../images/uni.jpg" alt="University of Paris">
+                        <div class="gallery-overlay">
+                            <h4>University of Paris</h4>
+                            <p>Her academic journey</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- IMAGE 4 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-card">
+                        <img src="../images/labortary.jpg" alt="Marie Curie's Career">
+                        <div class="gallery-overlay">
+                            <h4>Scientific Career</h4>
+                            <p>A life dedicated to science</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- IMAGE 5 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-card">
+                        <img src="../images/marie-laboratory.jpg" alt="Marie Curie in Laboratory">
+                        <div class="gallery-overlay">
+                            <h4>In the Laboratory</h4>
+                            <p>Her scientific experiments</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- IMAGE 6 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-card">
+                        <img src="../images/radium.jpg" alt="Radium">
+                        <div class="gallery-overlay">
+                            <h4>Discovery of Radium</h4>
+                            <p>A groundbreaking discovery</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- IMAGE 7 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-card">
+                        <img src="../images/polonium.jpg" alt="Polonium">
+                        <div class="gallery-overlay">
+                            <h4>Discovery of Polonium</h4>
+                            <p>A new element in science</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- IMAGE 8 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-card">
+                        <img src="../images/nobel-physics.jpg" alt="Nobel Prize in Physics">
+                        <div class="gallery-overlay">
+                            <h4>Nobel Prize in Physics</h4>
+                            <p>Her first Nobel recognition</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- IMAGE 9 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="gallery-card">
+                        <img src="../images/nobel-chemistry.jpg" alt="Nobel Prize in Chemistry">
+                        <div class="gallery-overlay">
+                            <h4>Nobel Prize in Chemistry</h4>
+                            <p>Her second Nobel recognition</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+<!-- GALLERY LIGHTBOX -->
+<div class="gallery-lightbox" id="galleryLightbox">
+
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">
+        &times;
+    </button>
+
+    <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous image">
+        <i class="bi bi-chevron-left"></i>
+    </button>
+
+    <div class="lightbox-content">
+        <img src="" alt="Gallery Image" id="lightboxImage">
+
+        <p id="lightboxCaption"></p>
+
+        <span id="lightboxCounter"></span>
+    </div>
+
+    <button class="lightbox-next" id="lightboxNext" aria-label="Next image">
+        <i class="bi bi-chevron-right"></i>
+    </button>
+
+</div>
+
+
+    <section class="page-story-section gallery-stories-section">
+        <div class="container">
+            <div class="story-section-heading">
+                <span class="section-subtitle">BEHIND THE IMAGES</span>
+                <h2>Stories in Every Photograph</h2>
+                <p>Explore the people, places and moments behind the images that document Marie Curie's scientific journey.</p>
+            </div>
+            <div class="story-card-grid">
+                <article class="story-card">
+                    <span class="story-card-meta">THE LABORATORY</span>
+                    <h3>Research in Difficult Conditions</h3>
+                    <p>Photographs of the Curies' modest Paris laboratory recall the demanding work that led to the study of radium and polonium.</p>
+                </article>
+                <article class="story-card">
+                    <span class="story-card-meta">A LIFE IN SCIENCE</span>
+                    <h3>More Than Portraits</h3>
+                    <p>Images of lectures, experiments and academic milestones show how Marie's role grew from researcher to respected professor.</p>
+                </article>
+                <article class="story-card">
+                    <span class="story-card-meta">SCIENCE IN ACTION</span>
+                    <h3>Taking X-Rays to the Front</h3>
+                    <p>During the First World War, Curie helped bring mobile X-ray units to field hospitals, extending her scientific work into medical service.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+   
+<!-- FOOTER -->
+<footer class="main-footer">
+    <div class="container">
+
+        <div class="row gy-4">
+
+            <div class="col-lg-3 col-md-6">
+                <a href="index.html" class="footer-brand">MC — Marie Curie</a>
+                <p>
+                    An interactive biography celebrating the life,
+                    discoveries and achievements of a remarkable
+                    Nobel Prize-winning scientist.
+                </p>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-6">
+                <h5>Explore</h5>
+                <ul>
+                    <li><a href="biography.html">Biography</a></li>
+                    <li><a href="education.html">Education</a></li>
+                    <li><a href="career.html">Career</a></li>
+                    <li><a href="research.html">Research</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-6 col-6">
+                <h5>Discover More</h5>
+                <ul>
+                    <li><a href="awards.html">Awards</a></li>
+                    <li><a href="books.html">Selected Works</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="references.html">References</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-6 footer-links">
+                <h5>Links</h5>
+                <ul>
+                    <li><i class="bi bi-link-45deg" aria-hidden="true"></i> <a href="https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/" target="_blank" rel="noopener noreferrer">Nobel Prize – Marie Curie, Physics 1903</a></li>
+                    <li><i class="bi bi-link-45deg" aria-hidden="true"></i> <a href="https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/biographical/" target="_blank" rel="noopener noreferrer">Nobel Prize – Marie Curie, Chemistry 1911</a></li>
+                    <li><i class="bi bi-link-45deg" aria-hidden="true"></i> <a href="https://www.sciencehistory.org/education/scientific-biographies/marie-sklodowska-curie/" target="_blank" rel="noopener noreferrer">Science History Institute – Marie Sklodowska Curie</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Marie Curie — A Life of Science. Educational project.</p>
+            <a href="#home">Back to Top ↑</a>
+        </div>
+
+    </div>
+</footer>
+
+
+<!-- LIVE INFORMATION TICKER -->
+<div class="live-ticker">
+    <div class="ticker-content">
+        <span><i class="bi bi-calendar3"></i> Date: <strong id="liveDate">Loading...</strong></span>
+        <span><i class="bi bi-clock"></i> Time: <strong id="liveTime">Loading...</strong></span>
+        <span><i class="bi bi-geo-alt"></i> Location: <strong id="liveLocation">Checking permission...</strong></span>
+        <span class="ticker-message">Celebrating curiosity, courage and scientific discovery.</span>
+    </div>
+</div>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Main JS -->
+    <script src="../js/script.js"></script>
+    <script src="../js/gallery.js"></script>
+
+</body>
+</html>

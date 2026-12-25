@@ -1,0 +1,721 @@
+/* ==========================================
+   MARIE CURIE - HOME PAGE
+   Navy Blue + Antique Gold Theme
+========================================== */
+
+:root {
+    --navy: #07182c;
+    --navy-light: #102b47;
+    --gold: #d6ad62;
+    --gold-dark: #b58a42;
+    --cream: #f8f5ee;
+    --white: #ffffff;
+    --text: #555b63;
+    --border: #e9e2d5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text);
+    background: var(--white);
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* ==========================================
+   NAVBAR
+========================================== */
+
+.custom-navbar {
+    background: var(--navy);
+    padding: 15px 0;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand-mark {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--gold);
+    color: var(--navy);
+    border-radius: 50%;
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.brand-name {
+    color: var(--white);
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.custom-navbar .nav-link {
+    color: rgba(255,255,255,0.82);
+    font-size: 12px;
+    font-weight: 500;
+    padding: 10px !important;
+    transition: 0.3s ease;
+}
+
+.custom-navbar .nav-link:hover,
+.custom-navbar .nav-link.active {
+    color: var(--gold);
+}
+
+.visitor-box {
+    color: var(--gold);
+    font-size: 11px;
+    border: 1px solid rgba(214,173,98,0.4);
+    padding: 8px 10px;
+    border-radius: 5px;
+    margin-left: 10px;
+    white-space: nowrap;
+}
+
+.visitor-box strong {
+    color: white;
+    margin-left: 3px;
+}
+
+.navbar-toggler {
+    border-color: rgba(214,173,98,0.6);
+}
+
+.navbar-toggler:focus {
+    box-shadow: 0 0 0 0.15rem rgba(214,173,98,0.3);
+}
+
+/* ==========================================
+   EDUCATION PAGE
+========================================== */
+
+.education-hero {
+    background: linear-gradient(rgba(7, 24, 44, 0.60), rgba(7, 24, 44, 0.65)),
+                url("../images/uni.jpg") center/cover no-repeat;
+    padding: 110px 20px;
+    color: #fff;
+    text-align: center;
+}
+
+.education-subtitle,
+.section-subtitle {
+    color: #d6ad62;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    display: inline-block;
+    margin-bottom: 18px;
+}
+
+.education-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.education-hero p {
+    max-width: 750px;
+    margin: auto;
+    color: #e0e3e8;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* ==========================================
+   EDUCATION INTRODUCTION
+========================================== */
+
+.section-padding {
+    padding: 90px 0;
+}
+
+.education-intro {
+    background: #f8f5ee;
+}
+
+.education-main-image {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 15px 35px rgba(7, 24, 44, 0.15);
+}
+
+.section-title {
+    color: #07182c;
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.education-intro p {
+    color: #555b63;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 18px;
+}
+
+
+/* ==========================================
+   EDUCATION CARDS SECTION
+========================================== */
+
+.education-cards-section {
+    background: #fff;
+}
+
+.section-description {
+    color: #777;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+.education-card {
+    height: 100%;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 28px rgba(7, 24, 44, 0.09);
+    border: 1px solid #eee8dc;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.education-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 16px 35px rgba(7, 24, 44, 0.16);
+}
+
+.education-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.education-card:hover img {
+    transform: scale(1.05);
+}
+
+.education-card-content {
+    padding: 25px 22px;
+}
+
+/* Shared page highlights and navigation */
+
+.page-story-section {
+    padding: 72px 0 76px;
+    background: #f8f5ee;
+}
+
+.story-section-heading {
+    max-width: 760px;
+    margin: 0 auto 34px;
+    text-align: center;
+}
+
+.story-section-heading .section-subtitle {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: #b58a42;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+}
+
+.story-section-heading h2 {
+    margin: 0 0 14px;
+    color: #07182c;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 3.2vw, 38px);
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.story-section-heading p {
+    max-width: 720px;
+    margin: 0 auto;
+    color: #626b74;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.story-card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.story-card {
+    padding: 26px 24px;
+    background: #fff;
+    border: 1px solid rgba(7, 24, 44, 0.08);
+    border-top: 3px solid #d6ad62;
+    border-radius: 8px;
+    box-shadow: 0 10px 24px rgba(7, 24, 44, 0.06);
+    animation: storyCardFadeIn 0.55s ease both;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.story-card:nth-child(2) {
+    animation-delay: 0.1s;
+}
+
+.story-card:nth-child(3) {
+    animation-delay: 0.2s;
+}
+
+.story-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 16px 30px rgba(7, 24, 44, 0.12);
+}
+
+.story-card-meta {
+    display: block;
+    margin-bottom: 12px;
+    color: #a77c36;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.story-card h3 {
+    margin: 0 0 12px;
+    color: #07182c;
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+.story-card p {
+    margin: 0;
+    color: #626b74;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+@keyframes storyCardFadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@media (max-width: 991px) {
+    .story-card-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 575px) {
+    .page-story-section {
+        padding: 56px 0 60px;
+    }
+
+    .story-section-heading {
+        margin-bottom: 26px;
+    }
+
+    .story-card-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .story-card {
+        padding: 22px 20px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .story-card {
+        animation: none;
+        transition: none;
+    }
+}
+
+.education-card-number {
+    color: #b58a42;
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.education-card h3 {
+    color: #07182c;
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    font-weight: 700;
+    margin: 12px 0;
+}
+
+.education-card p {
+    color: #666;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    line-height: 1.8;
+    min-height: 95px;
+}
+
+.education-read-more {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #b58a42;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.education-read-more:hover {
+    color: #07182c;
+    gap: 13px;
+}
+
+
+/* ==========================================
+   NAVBAR ACTIVE LINK
+========================================== */
+
+.navbar .nav-link.active {
+    color: #d6ad62 !important;
+    font-weight: 600;
+}
+
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 991px) {
+
+    .education-hero {
+        padding: 85px 20px;
+    }
+
+    .education-hero h1 {
+        font-size: 40px;
+    }
+
+    .section-padding {
+        padding: 70px 0;
+    }
+
+    .education-main-image {
+        height: 380px;
+    }
+
+    .section-title {
+        font-size: 32px;
+    }
+
+    .education-card p {
+        min-height: auto;
+    }
+}
+
+
+@media (max-width: 767px) {
+
+    .education-hero {
+        padding: 70px 18px;
+    }
+
+    .education-hero h1 {
+        font-size: 32px;
+    }
+
+    .education-hero p {
+        font-size: 13px;
+    }
+
+    .section-padding {
+        padding: 55px 0;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    .education-main-image {
+        height: 300px;
+    }
+
+    .education-card img {
+        height: 230px;
+    }
+
+    .education-card-content {
+        padding: 22px;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .education-hero h1 {
+        font-size: 27px;
+    }
+
+    .education-subtitle,
+    .section-subtitle {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .section-title {
+        font-size: 25px;
+    }
+
+    .education-main-image {
+        height: 250px;
+    }
+
+    .education-card img {
+        height: 200px;
+    }
+
+
+}
+/* ==========================================
+   FOOTER
+========================================== */
+
+.main-footer {
+    background: var(--navy);
+    color: rgba(255,255,255,0.7);
+    padding: 65px 0 0;
+}
+
+.footer-brand {
+    display: inline-block;
+    color: var(--gold);
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 600;
+    margin-bottom: 17px;
+}
+
+.main-footer p {
+    max-width: 390px;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.main-footer h5 {
+    color: var(--gold);
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.main-footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.main-footer li {
+    margin-bottom: 12px;
+}
+
+.main-footer li a {
+    color: rgba(255,255,255,0.7);
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.main-footer li a:hover {
+    color: var(--gold);
+    padding-left: 4px;
+}
+
+.main-footer .footer-links li {
+    display: flex;
+    align-items: flex-start;
+    gap: 6px;
+}
+
+.main-footer .footer-links li > i {
+    flex: 0 0 auto;
+    margin-top: 1px;
+    color: var(--gold);
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-top: 1px solid rgba(255,255,255,0.13);
+    margin-top: 45px;
+    padding: 22px 0;
+}
+
+.footer-bottom p {
+    margin: 0;
+    font-size: 10px;
+}
+
+.footer-bottom a {
+    color: var(--gold);
+    font-size: 11px;
+}
+
+/* ==========================================
+   EDUCATION DETAIL PAGE
+========================================== */
+
+.education-detail-hero {
+    background: linear-gradient(rgba(7, 24, 44, 0.60), rgba(7, 24, 44, 0.65)),
+                url("../images/early_edc.jpg") center/cover no-repeat;
+    padding: 100px 20px;
+    color: #fff;
+    text-align: center;
+}
+
+.education-detail-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 46px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.education-detail-hero p {
+    max-width: 750px;
+    margin: auto;
+    color: #e0e3e8;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.education-detail-section {
+    background: #f8f5ee;
+}
+
+.education-detail-image {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 15px 35px rgba(7, 24, 44, 0.15);
+}
+
+#detailContent p {
+    color: #555b63;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 20px;
+}
+
+#detailContent h3 {
+    color: #07182c;
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    font-weight: 700;
+    margin-top: 28px;
+    margin-bottom: 14px;
+}
+
+.education-back-link {
+    margin-top: 55px;
+}
+
+.education-back-link a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #b58a42;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.education-back-link a:hover {
+    color: #07182c;
+    gap: 15px;
+}
+
+@media (max-width: 991px) {
+    .education-detail-hero {
+        padding: 80px 20px;
+    }
+
+    .education-detail-hero h1 {
+        font-size: 38px;
+    }
+
+    .education-detail-image {
+        height: 380px;
+    }
+}
+
+@media (max-width: 767px) {
+    .education-detail-hero {
+        padding: 65px 18px;
+    }
+
+    .education-detail-hero h1 {
+        font-size: 30px;
+    }
+
+    .education-detail-hero p {
+        font-size: 13px;
+    }
+
+    .education-detail-image {
+        height: 300px;
+    }
+}
+
+@media (max-width: 480px) {
+    .education-detail-hero h1 {
+        font-size: 26px;
+    }
+
+    .education-detail-image {
+        height: 250px;
+    }
+}
+
